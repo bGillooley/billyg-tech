@@ -109,3 +109,201 @@ Likely outcome, to test: off-the-shelf passes the easy 60% of questions and fail
 9. **Ownership and handover:** whose accounts hold the hosting, database and LLM API keys? Ideally SITE's, from day one.
 10. **Support model:** who fixes it when Rhythm changes, a model is retired, or a figure is wrong?
 11. **Public teaser:** is there any non-member version (e.g. headline findings only) for marketing?
+
+
+
+
+
+
+
+
+# Ask SITE: questions for SITE before we begin
+
+**Purpose:** Before choosing between an off-the-shelf product and a custom build for Ask SITE, I need a few facts that only SITE has. Your answers decide what we test first, what the first version includes, and what it will cost to run.
+
+**From:** [Your name], **To:** Executive Director, SITE, **How your answers will be used:** to plan a short trial using a handful of SITE reports, and then to prepare the final recommendation, scope and cost estimate for Ask SITE.
+
+## Context
+
+Ask SITE will be a members-only assistant. Members type a question in everyday language, such as "What did US buyers say about South Africa in 2026, and how has that changed since 2024?" They get a plain-English answer with links to the exact report pages it came from.
+
+The reports themselves are the easy part. The hard part is getting numbers out of charts and tables accurately, and comparing years fairly. Before committing to a build, I'll run a small trial: a few real SITE reports and about 30 test questions, comparing two ready-made products with a simple custom version.
+
+Some of these questions are about research data, privacy and responsibilities. Please pass them to colleagues where that makes sense.
+
+## How to answer
+
+Please reply by **[date]**. It should take about 30–45 minutes. Write directly under each question. Short answers are fine. "I don't know" or "need to check with X" is useful too, so flag anything you're unsure of rather than skipping it. If something is easier to talk through, write "call" and we'll cover it when we next speak.
+
+## Research material
+
+### Do you have the underlying data behind the charts in your reports, for example the Excel files used to create them?
+
+_Why this matters: this is the single biggest factor in accuracy. With the data behind the charts, the assistant can quote exact figures; without it, figures have to be read from chart images, which is slower and riskier._
+
+>
+
+### If that data exists, who owns it: SITE, or the research partner who produced the report?
+
+>
+
+### Are the raw survey responses (the individual answers, not the published report) available to SITE?
+
+_Why this matters: version 1 will only use figures SITE has already published, but I need to know whether more detailed analysis is possible later._
+
+>
+
+### Were any reports produced with, or paid for by, partners or sponsors?
+
+_Why this matters: if so, we may need their permission before the reports are processed by an outside AI service._
+
+>
+
+### Which 7–8 documents could you send for the trial?
+
+_Ideally three consecutive years of the Incentive Travel Index, two Pulse surveys, one white paper and one quarterly paper._
+
+>
+
+### When could you send them?
+
+>
+
+## Who can use it
+
+### Should Ask SITE be available to all active members, or only certain membership categories?
+
+>
+
+### Should SITE staff have access too?
+
+>
+
+### Roughly how many people would be eligible to use it?
+
+>
+
+### Roughly how many questions a month would you expect members to ask, once it's established?
+
+_Why this matters: running costs rise with usage, so even a rough guess (e.g. "a few hundred" or "a few thousand") helps._
+
+>
+
+### Would you want a limited public version for non-members, for example headline findings only, to promote membership?
+
+>
+
+## What the assistant should and shouldn't do
+
+### Are there topics or types of question the assistant should refuse to answer?
+
+_The brief already rules out forecasts and advice on specific commercial decisions. Is there anything else?_
+
+>
+
+### What should members be told about the limits of the answers, for example in a disclaimer?
+
+>
+
+### Should members be able to ask questions and get answers in languages other than English?
+
+>
+
+### Who at SITE should handle it if a member reports that an answer is wrong?
+
+>
+
+## People and responsibilities
+
+### Who at SITE could act as the research lead for this project?
+
+_Why this matters: someone familiar with the research needs to approve the "correct answers" we test against and check figures taken from new reports. Probably 3–5 hours during the trial, then about an hour per new publication._
+
+>
+
+### How often is new research published?
+
+>
+
+### Who at SITE would send new reports and approve them before they appear in Ask SITE?
+
+>
+
+### Would SITE want a staff dashboard showing which topics members ask about?
+
+_Why this matters: member questions are useful insight for SITE's research planning, but collecting them affects privacy (see the next section)._
+
+>
+
+### Is there any other feature staff or researchers would want that members don't need?
+
+>
+
+## Privacy and data
+
+### Which SITE organisation is legally responsible for member data (the data controller), and in which country?
+
+>
+
+### Is there a person at SITE responsible for data protection or privacy who should review this project?
+
+>
+
+### How long should members' questions be kept?
+
+_A common approach: keep them identifiable for about 90 days, then keep only anonymous totals._
+
+>
+
+### Who at SITE should be allowed to see members' questions?
+
+>
+
+### Does SITE have a preference for where data is stored, for example within the EU?
+
+>
+
+## Website and membership system
+
+### Is it acceptable for version 1 to be its own page, linked from mySITE and the Learn Hub, rather than built into them?
+
+_Why this matters: building it into those sites depends on what Rhythm and Learn Hub technically allow. A linked page with members-only login can launch sooner, and embedding can follow._
+
+>
+
+### Who is SITE's contact at Rhythm Software?
+
+>
+
+### May I contact Rhythm directly about connecting Ask SITE to member logins?
+
+>
+
+### Who is SITE's contact for the Learn Hub platform?
+
+>
+
+### Do Ask SITE pages need to meet a particular accessibility standard?
+
+>
+
+## Ownership and support
+
+### Are you happy for the hosting and AI service accounts to be set up in SITE's name, with SITE paying for them directly?
+
+_Why this matters: it means SITE owns everything from day one and isn't dependent on me to keep the service running._
+
+>
+
+### What level of ongoing support would SITE expect after launch?
+
+_For example: fixes only, adding new reports, regular check-ups when AI models are updated._
+
+>
+
+## Anything else?
+
+### Is there anything I haven't asked about that I should know, such as concerns from members or the board, deadlines, or events where you'd like to launch Ask SITE?
+
+>
+
