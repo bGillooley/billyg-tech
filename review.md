@@ -305,5 +305,158 @@ _For example: fixes only, adding new reports, regular check-ups when AI models a
 
 ### Is there anything I haven't asked about that I should know, such as concerns from members or the board, deadlines, or events where you'd like to launch Ask SITE?
 
+
+
+# Ask SITE: integration questions for Rhythm Software
+
+**Purpose:** SITE plans a members-only AI research assistant, "Ask SITE", that signs members in through their existing Rhythm credentials. Your answers decide how sign-in and membership checks are designed, and whether Ask SITE can appear inside the mySITE portal or must be a separate linked site.
+
+**From:** [Your name], developer working on behalf of SITE, **To:** Rhythm Software (SITE account / technical integration contact), **How your answers will be used:** to design Ask SITE's sign-in and access control, and in the scope and cost estimate presented to SITE.
+
+## Context
+
+Ask SITE is a separate web application, planned at `ask.siteglobal.com`. It will not use WordPress for member authentication, and it does not need write access to Rhythm.
+
+Our understanding is that Rhythm provides Auth0-based OIDC/OAuth 2.0 sign-in and REST APIs. We'd like to use the server-side OIDC Authorization Code flow with PKCE. Ask SITE would store only a stable member/contact identifier and a membership eligibility result. No other member data is needed.
+
+Please correct anything in this description that doesn't match how Rhythm works.
+
+## How to answer
+
+Please reply by **[date]**. Short answers, links to documentation and "this depends on SITE's plan" are all useful. If something needs a call, write "call". If a question doesn't apply to Rhythm's setup, please say so and tell us what we should be asking instead.
+
+## Registering Ask SITE for sign-in
+
+### Can SITE register a new OIDC client application for Ask SITE?
+
 >
+
+### Who carries out the registration: SITE through an admin console, or Rhythm on SITE's behalf?
+
+>
+
+### Is there a separate test/sandbox environment, with test member accounts, that we can integrate against before going live?
+
+>
+
+### Which grant types and settings are supported for a server-side web app (Authorization Code with PKCE, confidential client secret, refresh tokens)?
+
+>
+
+### Which allowed callback and logout URLs can be configured, and are wildcard or subdomain URLs allowed?
+
+>
+
+### Is there a single logout mechanism, so that signing out of mySITE also ends Ask SITE sessions?
+
+>
+
+## Member identity
+
+### Which claim in the ID token holds a stable, unique member/contact identifier?
+
+_Why this matters: Ask SITE stores only this ID, so it must never change for a member, for example on an email change or membership renewal._
+
+>
+
+### Is that identifier the same one used by Rhythm's REST APIs?
+
+>
+
+### Which other claims are included by default in the ID token?
+
+_Why this matters: we want as little personal data as possible; we don't need name or email unless it's unavoidable._
+
+>
+
+### Can company/organisation accounts and individual contacts both sign in, and how would we tell them apart?
+
+>
+
+## Checking membership eligibility
+
+### Can membership status (active, lapsed, category) be included as a claim in the token?
+
+>
+
+### If not, which REST API endpoint returns a contact's current membership status and category?
+
+>
+
+### Can a Rhythm security policy or role be used to decide who may access Ask SITE?
+
+_Why this matters: SITE may limit access to certain membership categories, and a policy managed in Rhythm would let SITE staff control this without code changes._
+
+>
+
+### How quickly does a lapse or cancellation in Rhythm show up in the token or API response?
+
+>
+
+### What API authentication method is used for server-to-server calls (client credentials, API key, other)?
+
+>
+
+### Are there API rate limits or usage caps we should design around?
+
+>
+
+## Commercial and support
+
+### Is API and OIDC client access included in SITE's current Rhythm subscription?
+
+>
+
+### If not, what would it cost, and how is it billed?
+
+>
+
+### Who is our technical contact at Rhythm during development?
+
+>
+
+### Are there terms or approvals required before a third-party application connects to SITE's Rhythm instance?
+
+>
+
+### Is there any notice period for changes to the authentication setup or APIs that would affect Ask SITE?
+
+>
+
+## The mySITE portal
+
+### Can the mySITE portal (`myportal.siteglobal.com`) show an external application inside a page, for example via an iframe?
+
+>
+
+### Does the portal set any headers (such as a Content Security Policy) that would block embedding `ask.siteglobal.com`?
+
+>
+
+### Can SITE add a custom menu item or link in mySITE that points to Ask SITE?
+
+>
+
+### If a member is already signed in to mySITE, will they be signed in to Ask SITE automatically through the shared Auth0 session?
+
+_Why this matters: members shouldn't have to sign in twice._
+
+>
+
+## Learn Hub
+
+### Does SITE's Learn Hub (Cadmium Elevate) currently sign members in through Rhythm/Auth0?
+
+>
+
+### If it does, is that the same Auth0 tenant and session that mySITE uses?
+
+>
+
+## Anything else?
+
+### Is there anything we haven't asked that we should know, such as other SITE integrations, known limitations, or similar projects you've supported?
+
+>
+
 
